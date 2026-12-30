@@ -72,6 +72,18 @@
     if (e.key === 'Escape') closeLightbox();
   });
 
+  // Interactive before/after compare sliders
+  document.querySelectorAll('.compare-wrap').forEach((wrap) => {
+    const range = wrap.querySelector('.compare-range');
+    if (!range) return;
+    const setPos = (val) => {
+      const clamped = Math.min(100, Math.max(0, Number(val)));
+      wrap.style.setProperty('--pos', `${clamped}%`);
+      range.value = String(clamped);
+    };
+    range.addEventListener('input', (e) => setPos(e.target.value));
+  });
+
   // Team toggle
   const teamToggle = document.getElementById('teamToggle');
   const teamList = document.getElementById('teamList');

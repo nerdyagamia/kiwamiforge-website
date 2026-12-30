@@ -22,6 +22,7 @@
       </button>
       <nav class="nav-links" id="navLinks">
         <a href="#features">Features</a>
+        <a href="#compare">Compare</a>
         <a href="#ros2">ROS 2</a>
         <a href="#themes">Themes</a>
         <a href="#team">Team</a>
@@ -149,6 +150,83 @@
       </div>
     </section>
 
+    <section id="compare" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interactive Before &amp; After Comparisons</h2>
+          <p>Drag the slider handles to inspect Smart Auto-Arrange and switch between 2D Layout and 3D PCB view.</p>
+        </div>
+
+        <div class="compare-stack">
+          <div class="compare-block">
+            <h3 class="compare-title">Smart Auto-Arrange (Before ↔ After)</h3>
+            <div class="compare-wrap" style="--pos: 50%">
+              <img
+                src="assets/images/arrange-after.png"
+                alt="PCB layout after Smart Auto-Arrange in KiwamiForge"
+                class="compare-img"
+                draggable="false"
+              />
+              <div class="compare-before">
+                <img
+                  src="assets/images/arrange-before.png"
+                  alt="PCB layout before Smart Auto-Arrange in KiwamiForge"
+                  class="compare-img"
+                  draggable="false"
+                />
+              </div>
+              <span class="compare-label compare-label-left">Before</span>
+              <span class="compare-label compare-label-right">After Auto-Arrange</span>
+              <div class="compare-divider" aria-hidden="true">
+                <div class="compare-handle">↔</div>
+              </div>
+              <input
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                class="compare-range"
+                aria-label="Compare PCB layout before and after auto-arrange"
+              />
+            </div>
+          </div>
+
+          <div class="compare-block">
+            <h3 class="compare-title">2D Layout ↔ 3D PCB</h3>
+            <div class="compare-wrap" style="--pos: 50%">
+              <img
+                src="assets/images/board-3d.png"
+                alt="3D PCB view in KiwamiForge"
+                class="compare-img"
+                draggable="false"
+              />
+              <div class="compare-before">
+                <img
+                  src="assets/images/board.png"
+                  alt="2D PCB layout editor in KiwamiForge"
+                  class="compare-img"
+                  draggable="false"
+                />
+              </div>
+              <span class="compare-label compare-label-left">2D Layout</span>
+              <span class="compare-label compare-label-right">3D View</span>
+              <div class="compare-divider" aria-hidden="true">
+                <div class="compare-handle">↔</div>
+              </div>
+              <input
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                class="compare-range"
+                aria-label="Compare 2D layout and 3D PCB view"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="ros2" class="section section-alt">
       <div class="container vision-box">
         <div class="badge">ROS 2 Ready Workflow</div>
@@ -233,12 +311,12 @@
           </div>
           <div class="team-card">
             <h3>Mohamed Sherif</h3>
-            <p class="team-role">Contributor</p>
+            <p class="team-role">3D Design Software Subteam Lead</p>
             <a href="https://github.com/MohamedSherif101" target="_blank" rel="noopener">@MohamedSherif101</a>
           </div>
           <div class="team-card">
-            <h3>Youssef</h3>
-            <p class="team-role">Contributor</p>
+            <h3>Youssry</h3>
+            <p class="team-role">Stress Analysis &amp; FEA Subteam Lead</p>
             <a href="https://github.com/youssynth" target="_blank" rel="noopener">@youssynth</a>
           </div>
         </div>
