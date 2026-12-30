@@ -84,24 +84,6 @@
     range.addEventListener('input', (e) => setPos(e.target.value));
   });
 
-  // Team toggle
-  const teamToggle = document.getElementById('teamToggle');
-  const teamList = document.getElementById('teamList');
-  if (teamToggle && teamList) {
-    teamToggle.addEventListener('click', () => {
-      const willShow = teamList.hasAttribute('hidden');
-      if (willShow) {
-        teamList.removeAttribute('hidden');
-        teamToggle.setAttribute('aria-expanded', 'true');
-        teamToggle.textContent = 'Hide Team Members';
-      } else {
-        teamList.setAttribute('hidden', '');
-        teamToggle.setAttribute('aria-expanded', 'false');
-        teamToggle.textContent = 'Show Team Members';
-      }
-    });
-  }
-
   // Ambient anime petals & forge embers background animation
   const canvas = document.getElementById('animeParticles');
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

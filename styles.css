@@ -38,7 +38,7 @@ body {
   z-index: -2;
   background:
     linear-gradient(180deg, rgba(11, 13, 18, 0.70) 0%, rgba(11, 13, 18, 0.84) 55%, rgba(11, 13, 18, 0.92) 100%),
-    url("assets/images/anime-bg.png") center / cover no-repeat;
+    url("assets/images/anime-bg.webp") center / cover no-repeat;
   animation: animeDrift 28s ease-in-out infinite alternate;
   will-change: transform;
 }
@@ -546,6 +546,33 @@ a:hover {
   opacity: 0;
   cursor: ew-resize;
   z-index: 5;
+}
+
+/* Export list & disabled button */
+.export-list {
+  list-style: none;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.export-list li::before {
+  content: "▸ ";
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.export-list strong {
+  color: var(--text);
+}
+
+.btn-disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  pointer-events: none;
 }
 
 /* Team */

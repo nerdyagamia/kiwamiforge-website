@@ -5,7 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KiwamiForge (極み) — Design an Entire Robot in One Forge</title>
   <meta name="description" content="KiwamiForge is a free desktop CAD app for designing a whole robot: parts, moving joints, circuits, firmware, and PCBs — all in one place." />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Open Graph / Discord / WhatsApp -->
+  <meta property="og:title" content="KiwamiForge (極み) — Design an Entire Robot in One Forge" />
+  <meta property="og:description" content="Free desktop CAD app for robot design: 2D sketches, 3D parts, moving joints, autorouted PCBs, circuit simulation, and firmware in one workspace." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nerdyagamia.github.io/kiwamiforge-website/" />
+  <meta property="og:image" content="https://nerdyagamia.github.io/kiwamiforge-website/assets/images/og-preview.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KiwamiForge (極み) — Design an Entire Robot in One Forge" />
+  <meta name="twitter:description" content="Free desktop CAD app for robot design: 2D sketches, 3D parts, moving joints, autorouted PCBs, circuit simulation, and firmware." />
+  <meta name="twitter:image" content="https://nerdyagamia.github.io/kiwamiforge-website/assets/images/og-preview.jpg" />
+
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <div class="anime-bg" aria-hidden="true"></div>
@@ -28,7 +43,7 @@
         <a href="#team">Team</a>
         <a href="#download">Download</a>
         <a href="#vision">Vision</a>
-        <a href="#download" class="btn btn-sm btn-primary">Try Demo</a>
+        <a href="#download" class="btn btn-sm btn-primary">Demo</a>
       </nav>
     </div>
   </header>
@@ -37,21 +52,21 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="badge">極み · Free &amp; Open Robotics CAD</div>
+          <div class="badge">極み · Free Robotics CAD</div>
           <h1>Design an entire robot in one forge.</h1>
           <p class="hero-sub">
             Mechanical parts, moving joints, circuits, board firmware, and 3D PCBs —
             unified in one fast desktop app built to be free and accessible to everyone.
           </p>
           <div class="hero-actions">
-            <a href="#download" class="btn btn-primary">Download Demo</a>
+            <a href="#download" class="btn btn-primary">Demo Downloads</a>
             <a href="#features" class="btn btn-secondary">Explore Features</a>
           </div>
-          <p class="hero-note">Standalone Windows &amp; Linux demo builds. No source setup required.</p>
+          <p class="hero-note">Designed for Windows &amp; Linux desktop workflows.</p>
         </div>
         <div class="hero-media">
           <img
-            src="assets/images/robot.png"
+            src="assets/images/robot.webp"
             alt="A humanoid robot in the middle of a step with a slider for every joint in KiwamiForge"
             class="hero-img zoomable"
           />
@@ -68,7 +83,7 @@
 
         <div class="features-grid">
           <article class="card">
-            <img src="assets/images/sketch.png" alt="Constrained 2D sketch of a motor plate" class="card-img zoomable" loading="lazy" />
+            <img src="assets/images/sketch.webp" alt="Constrained 2D sketch of a motor plate" class="card-img zoomable" loading="lazy" />
             <div class="card-body">
               <h3>Constrained 2D Sketching</h3>
               <p>Draw lines, circles, and arcs with live dimensions and geometric rules. Blue moves, white is fully defined, red flags conflicts.</p>
@@ -76,7 +91,7 @@
           </article>
 
           <article class="card">
-            <img src="assets/images/part.png" alt="Parametric 3D bearing housing with feature history" class="card-img zoomable" loading="lazy" />
+            <img src="assets/images/part.webp" alt="Parametric 3D bearing housing with feature history" class="card-img zoomable" loading="lazy" />
             <div class="card-body">
               <h3>Parametric 3D Parts</h3>
               <p>Turn sketches into solid parts with holes, fillets, gears, threads, bolts, and bearings. Export STL for printing or STEP for other CAD tools.</p>
@@ -84,7 +99,7 @@
           </article>
 
           <article class="card">
-            <img src="assets/images/section.png" alt="Planetary gearbox cut in half with section view" class="card-img zoomable" loading="lazy" />
+            <img src="assets/images/section.webp" alt="Planetary gearbox cut in half with section view" class="card-img zoomable" loading="lazy" />
             <div class="card-body">
               <h3>Section Views &amp; Interference</h3>
               <p>Cut through any assembly to inspect clearances, measure dimensions, and catch colliding parts before you print or machine them.</p>
@@ -92,7 +107,7 @@
           </article>
 
           <article class="card">
-            <img src="assets/images/engine.png" alt="Jet engine assembly with hundreds of parts" class="card-img zoomable" loading="lazy" />
+            <img src="assets/images/engine.webp" alt="Jet engine assembly with hundreds of parts" class="card-img zoomable" loading="lazy" />
             <div class="card-body">
               <h3>Large Assemblies at Speed</h3>
               <p>Engineered to stay responsive with hundreds of parts — tested on full jet engine and V8 assemblies.</p>
@@ -100,7 +115,7 @@
           </article>
 
           <article class="card">
-            <img src="assets/images/drawing.png" alt="Workshop engineering drawing with views and parts list" class="card-img zoomable" loading="lazy" />
+            <img src="assets/images/drawing.webp" alt="Workshop engineering drawing with views and parts list" class="card-img zoomable" loading="lazy" />
             <div class="card-body">
               <h3>Workshop Drawings</h3>
               <p>Generate fabrication sheets with orthographic views, sections, dimensions, and a parts list. Export to PDF, SVG, or DXF.</p>
@@ -108,7 +123,7 @@
           </article>
 
           <article class="card">
-            <img src="assets/images/board-3d.png" alt="3D PCB view inside KiwamiForge" class="card-img zoomable" loading="lazy" />
+            <img src="assets/images/board-3d.webp" alt="3D PCB view inside KiwamiForge" class="card-img zoomable" loading="lazy" />
             <div class="card-body">
               <h3>2D &amp; 3D PCB Design</h3>
               <p>Lay out custom boards in 2D and preview them in 3D right alongside your robot's mechanical enclosure.</p>
@@ -116,34 +131,26 @@
           </article>
 
           <article class="card">
-            <img src="assets/images/board-before-after.png" alt="PCB autorouting and auto-shrink before and after in KiwamiForge" class="card-img zoomable" loading="lazy" />
+            <img src="assets/images/board-before-after.webp" alt="PCB autorouting and auto-shrink before and after in KiwamiForge" class="card-img zoomable" loading="lazy" />
             <div class="card-body">
-              <h3>Autorouting &amp; Auto-Shrink PCB</h3>
-              <p>Let the upgraded board editor automatically route traces and shrink the board outline to a tight, clean footprint.</p>
+              <h3>Autorouting, Auto-Arrange &amp; Auto-Shrink</h3>
+              <p>Automatically arrange components, route traces, and shrink the board outline to a tight, clean footprint.</p>
             </div>
           </article>
 
           <article class="card">
-            <img src="assets/images/arrange-before-after.png" alt="PCB auto-arrange before and after in KiwamiForge" class="card-img zoomable" loading="lazy" />
+            <img src="assets/images/program.webp" alt="Firmware editor for the robot board" class="card-img zoomable" loading="lazy" />
             <div class="card-body">
-              <h3>Smart Auto-Arrange</h3>
-              <p>Organize components automatically for cleaner routing and shorter paths — ready to inspect in 2D or 3D right alongside your robot.</p>
+              <h3>Board Programming</h3>
+              <p>Write the program that runs on your robot's board and manage pin assignments directly in the same workspace.</p>
             </div>
           </article>
 
           <article class="card">
-            <img src="assets/images/program.png" alt="Firmware editor for the robot board" class="card-img zoomable" loading="lazy" />
+            <img src="assets/images/live.webp" alt="Live circuit simulation view in KiwamiForge" class="card-img zoomable" loading="lazy" />
             <div class="card-body">
-              <h3>Board Programming &amp; Live Control</h3>
-              <p>Write the program that runs on your robot's board and drive joints live from the same workspace.</p>
-            </div>
-          </article>
-
-          <article class="card">
-            <img src="assets/images/live.png" alt="Live robot control view in KiwamiForge" class="card-img zoomable" loading="lazy" />
-            <div class="card-body">
-              <h3>Real-Time Testing</h3>
-              <p>Move joints interactively and verify behavior directly in the viewport before deploying to hardware.</p>
+              <h3>Live Circuit Simulation</h3>
+              <p>Test your electronics interactively right in the editor and verify circuit behavior before fabricating your board.</p>
             </div>
           </article>
         </div>
@@ -162,21 +169,19 @@
             <h3 class="compare-title">Smart Auto-Arrange (Before ↔ After)</h3>
             <div class="compare-wrap" style="--pos: 50%">
               <img
-                src="assets/images/arrange-after.png"
+                src="assets/images/arrange-after.webp"
                 alt="PCB layout after Smart Auto-Arrange in KiwamiForge"
                 class="compare-img"
                 draggable="false"
               />
               <div class="compare-before">
                 <img
-                  src="assets/images/arrange-before.png"
+                  src="assets/images/arrange-before.webp"
                   alt="PCB layout before Smart Auto-Arrange in KiwamiForge"
                   class="compare-img"
                   draggable="false"
                 />
               </div>
-              <span class="compare-label compare-label-left">Before</span>
-              <span class="compare-label compare-label-right">After Auto-Arrange</span>
               <div class="compare-divider" aria-hidden="true">
                 <div class="compare-handle">↔</div>
               </div>
@@ -195,14 +200,14 @@
             <h3 class="compare-title">2D Layout ↔ 3D PCB</h3>
             <div class="compare-wrap" style="--pos: 50%">
               <img
-                src="assets/images/board-3d.png"
+                src="assets/images/board-3d.webp"
                 alt="3D PCB view in KiwamiForge"
                 class="compare-img"
                 draggable="false"
               />
               <div class="compare-before">
                 <img
-                  src="assets/images/board.png"
+                  src="assets/images/board.webp"
                   alt="2D PCB layout editor in KiwamiForge"
                   class="compare-img"
                   draggable="false"
@@ -228,18 +233,28 @@
     </section>
 
     <section id="ros2" class="section section-alt">
-      <div class="container vision-box">
-        <div class="badge">ROS 2 Ready Workflow</div>
-        <h2>Built to Accelerate ROS 2 Robotics</h2>
-        <p>
-          Robotics teams spend weeks translating mechanical CAD, joint limits, meshes, electronics,
-          and firmware across disconnected tools before a robot ever moves in <strong>ROS 2</strong>.
-        </p>
-        <p>
-          KiwamiForge brings the whole robot — parametric parts, articulated joints, autorouted &amp;
-          auto-arranged PCBs, and onboard firmware — into one unified desktop workspace so you can
-          iterate faster from initial sketch to ROS 2 simulation and real hardware.
-        </p>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge">ROS 2 Ready Exports</div>
+          <h2>Direct Export to ROS 2 &amp; Simulation</h2>
+          <p class="hero-sub">
+            Skip the manual translation between CAD and simulation. KiwamiForge exports real, ready-to-use
+            robotics artifacts straight from your model:
+          </p>
+          <ul class="export-list">
+            <li><strong>URDF robot descriptions</strong> with link hierarchy and joint limits</li>
+            <li><strong>STL &amp; STEP meshes</strong> for 3D printing, Gazebo, and RViz2</li>
+            <li><strong>Workshop drawings</strong> exported as PDF, SVG, and DXF</li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <img
+            src="assets/images/robot.webp"
+            alt="Humanoid robot with articulated joints ready for URDF and ROS 2 export"
+            class="hero-img zoomable"
+            loading="lazy"
+          />
+        </div>
       </div>
     </section>
 
@@ -251,15 +266,15 @@
         </div>
 
         <div class="theme-tabs" role="tablist" aria-label="KiwamiForge Themes">
-          <button class="theme-btn active" role="tab" aria-selected="true" data-img="assets/images/theme-crimson.png" data-label="Crimson theme">Crimson</button>
-          <button class="theme-btn" role="tab" aria-selected="false" data-img="assets/images/theme-pitlane.png" data-label="Pitlane theme">Pitlane</button>
-          <button class="theme-btn" role="tab" aria-selected="false" data-img="assets/images/theme-sakura.png" data-label="Sakura theme">Sakura</button>
+          <button class="theme-btn active" role="tab" aria-selected="true" data-img="assets/images/theme-crimson.webp" data-label="Crimson theme">Crimson</button>
+          <button class="theme-btn" role="tab" aria-selected="false" data-img="assets/images/theme-pitlane.webp" data-label="Pitlane theme">Pitlane</button>
+          <button class="theme-btn" role="tab" aria-selected="false" data-img="assets/images/theme-sakura.webp" data-label="Sakura theme">Sakura</button>
         </div>
 
         <div class="theme-preview">
           <img
             id="themePreviewImg"
-            src="assets/images/theme-crimson.png"
+            src="assets/images/theme-crimson.webp"
             alt="KiwamiForge Crimson theme preview"
             class="zoomable"
           />
@@ -267,43 +282,11 @@
       </div>
     </section>
 
-    <section id="download" class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Download the Demo</h2>
-          <p>Try the standalone working application directly on your device — no Python environment or source code required.</p>
-        </div>
-
-        <div class="download-grid">
-          <div class="download-card">
-            <div class="platform-tag">Windows 10 / 11 (x64)</div>
-            <h3>Windows Standalone Demo</h3>
-            <p>Ready-to-run packaged binary hosted on GitHub Releases. Download, extract, and launch KiwamiForge.</p>
-            <a href="https://github.com/nerdyagamia/kiwamiforge-website/releases" target="_blank" rel="noopener" class="btn btn-primary">Download for Windows</a>
-          </div>
-
-          <div class="download-card">
-            <div class="platform-tag">Linux (x86_64)</div>
-            <h3>Linux Standalone Demo</h3>
-            <p>Self-contained demo build hosted on GitHub Releases. No dependencies or manual setup needed.</p>
-            <a href="https://github.com/nerdyagamia/kiwamiforge-website/releases" target="_blank" rel="noopener" class="btn btn-secondary">Download for Linux</a>
-          </div>
-        </div>
-        <p class="download-note">
-          Demo builds are published exclusively as compiled binaries under
-          <a href="https://github.com/nerdyagamia/kiwamiforge-website/releases" target="_blank" rel="noopener">GitHub Releases</a>.
-        </p>
-      </div>
-    </section>
-
     <section id="team" class="section section-alt">
       <div class="container vision-box">
         <h2>TEAM</h2>
         <p>The people building KiwamiForge and making full-stack robotics CAD accessible to everyone.</p>
-        <button class="btn btn-primary team-toggle" id="teamToggle" aria-expanded="false" aria-controls="teamList">
-          Show Team Members
-        </button>
-        <div class="team-grid" id="teamList" hidden>
+        <div class="team-grid">
           <div class="team-card">
             <h3>Mahmoud Saleh Agamia</h3>
             <p class="team-role">Creator &amp; Lead Developer</p>
@@ -323,13 +306,38 @@
       </div>
     </section>
 
-    <section id="vision" class="section">
+    <section id="download" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Download the Demo</h2>
+          <p>Public demo binaries are temporarily paused while packaging is hardened to keep private source files out of the bundle.</p>
+        </div>
+
+        <div class="download-grid">
+          <div class="download-card">
+            <div class="platform-tag">Windows 10 / 11 (x64)</div>
+            <h3>Windows Standalone Demo</h3>
+            <p>Coming soon — direct download link and exact file size will appear here once the hardened build is published.</p>
+            <span class="btn btn-secondary btn-disabled" aria-disabled="true">Temporarily Paused</span>
+          </div>
+
+          <div class="download-card">
+            <div class="platform-tag">Linux (x86_64)</div>
+            <h3>Linux Standalone Demo</h3>
+            <p>Temporarily taken down while we strip runtime C source files and harden the packaged binary.</p>
+            <span class="btn btn-secondary btn-disabled" aria-disabled="true">Temporarily Paused</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="vision" class="section section-alt">
       <div class="container vision-box">
         <h2>Our Vision</h2>
         <p>
           <em>Kiwami</em> (極み) is Japanese for the utmost of something — the ultimate forge.
           KiwamiForge is being built with one goal: to make full-stack robot design
-          <strong>free, open, and accessible to everyone</strong> — students, makers, and engineers alike.
+          <strong>free and accessible to everyone</strong> — students, makers, and engineers alike.
         </p>
         <p>
           Instead of juggling five expensive tools for CAD, kinematics, schematics, PCBs, and firmware,
@@ -347,9 +355,11 @@
       </div>
       <div class="footer-links">
         <a href="#features">Features</a>
+        <a href="#compare">Compare</a>
+        <a href="#ros2">ROS 2</a>
         <a href="#themes">Themes</a>
+        <a href="#team">Team</a>
         <a href="#download">Download</a>
-        <a href="https://github.com/nerdyagamia/kiwamiforge-website/releases" target="_blank" rel="noopener">Releases</a>
       </div>
     </div>
   </footer>
@@ -359,6 +369,6 @@
     <img id="lightboxImg" src="" alt="" />
   </div>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
